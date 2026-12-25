@@ -13,6 +13,7 @@ Tu deves adicionar uma ligação no topo de cada página que vai diretamente par
 Normalmente, isto é feito no topo de `App.vue` visto que será o primeiro elemento concentrável em todas as tuas páginas:
 
 ```vue-html
+<span ref="backToTop" tabindex="-1" />
 <ul class="skip-links">
   <li>
     <a href="#main" ref="skipLink" class="skip-link">Skip to main content</a>
@@ -23,6 +24,9 @@ Normalmente, isto é feito no topo de `App.vue` visto que será o primeiro eleme
 Para esconder a ligação se não ela é focada, podes adicionar o seguinte estilo:
 
 ```css
+.skip-links {
+  list-style: none;
+}
 .skip-link {
   white-space: nowrap;
   margin: 1em auto;
@@ -40,7 +44,7 @@ Para esconder a ligação se não ela é focada, podes adicionar o seguinte esti
 }
 ```
 
-Uma vez que o utilizador mudar a rota, traga o foco de volta para a ligação saltar. Isto pode ser alcançado chamando o foco na referência do modelo de marcação da ligação saltar (assumindo o uso da `vue-router`):
+Uma vez que o utilizador mudar a rota, traga o foco de volta para o início da página, logo antes da ligação de salto. Isto pode ser alcançado chamando o foco na referência `backToTop` do modelo de marcação (assumindo o uso da `vue-router`):
 
 <div class="options-api">
 
@@ -49,7 +53,7 @@ Uma vez que o utilizador mudar a rota, traga o foco de volta para a ligação sa
 export default {
   watch: {
     $route() {
-      this.$refs.skipLink.focus()
+      this.$refs.backToTop.focus()
     }
   }
 }
@@ -65,12 +69,12 @@ import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 
 const route = useRoute()
-const skipLink = ref()
+const backToTop = ref()
 
 watch(
   () => route.path,
   () => {
-    skipLink.value.focus()
+    backToTop.value.focus()
   }
 )
 </script>
@@ -97,13 +101,13 @@ Os utilizadores podem navegar em uma aplicação através dos cabeçalhos. Ter c
 ```vue-html
 <main role="main" aria-labelledby="main-title">
   <h1 id="main-title">Main title</h1>
-  <section aria-labelledby="section-title">
-    <h2 id="section-title"> Section Title </h2>
+  <section aria-labelledby="section-title-1">
+    <h2 id="section-title-1"> Section Title </h2>
     <h3>Section Subtitle</h3>
     <!-- Content -->
   </section>
-  <section aria-labelledby="section-title">
-    <h2 id="section-title"> Section Title </h2>
+  <section aria-labelledby="section-title-2">
+    <h2 id="section-title-2"> Section Title </h2>
     <h3>Section Subtitle</h3>
     <!-- Content -->
     <h3>Section Subtitle</h3>
