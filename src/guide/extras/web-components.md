@@ -119,7 +119,7 @@ document.body.appendChild(
 
 #### Ciclo de Vida {#lifecycle}
 
-- Um elemento personalizado de Vue montará uma instância de componente de Vue interna dentro da sua raiz sombra quando a [`connectedCallback`](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements#using_the_lifecycle_callbacks) do elemento for chamada pela primeira vez.
+- Um elemento personalizado de Vue montará uma instância de componente de Vue interna dentro da sua raiz sombra quando a [`connectedCallback`](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements#custom_element_lifecycle_callbacks) do elemento for chamada pela primeira vez.
 
 - Quando a `disconnectedCallback` do elemento for invocada, a Vue verificará se o elemento está separado do documento depois de um tiquetaque de micro-tarefa.
 

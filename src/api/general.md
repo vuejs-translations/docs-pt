@@ -220,7 +220,7 @@ Define um componente assíncrono que é carregado preguiçosamente apenas quando
 
 ## `defineCustomElement()` {#definecustomelement}
 
-Este método aceita o mesmo argumento que [`defineComponent`](#definecomponent), porém este retorna um construtor de classe de [Elemento Personalizado](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements) nativo.
+Este método aceita o mesmo argumento que [`defineComponent`](#definecomponent), porém este retorna um construtor de classe de [Elemento Personalizado](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements) nativo.
 
 - **Tipo**
 
