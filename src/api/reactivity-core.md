@@ -40,7 +40,7 @@ Recebe um valor interno e retorna um objeto de referência reativa e mutável, q
   ```
 
 - **Consultar também:**
-  - [Guia - Variáveis Reativas com `ref()`](/guide/essentials/reactivity-fundamentals#reactive-variables-with-ref)
+  - [Guia - Variáveis Reativas com `ref()`](/guide/essentials/reactivity-fundamentals#ref)
   - [Guia - Tipificando a `ref()`](/guide/typescript/composition-api#typing-ref) <sup class="vt-badge ts" data-text="typescript" />
 
 ## `computed()` {#computed}
