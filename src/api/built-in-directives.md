@@ -162,7 +162,7 @@ Interpreta o elemento ou bloco de modelo de marcação várias vezes baseada na 
   </div>
   ```
 
-  `v-for` também pode trabalhar com valores que implementam o [Protocolo Iterável](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#The_iterable_protocol), incluindo os `Map` e `Set` nativos.
+  `v-for` também pode trabalhar com valores que implementam o [Protocolo Iterável](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol), incluindo os `Map` e `Set` nativos.
 
 - **Consultar também**
   - [Interpretação de Lista](/guide/essentials/list)
